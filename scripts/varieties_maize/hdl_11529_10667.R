@@ -70,8 +70,8 @@ carob_script <- function(path) {
     # location and dates from 12CHTSPROA-Locations.xls
 	d0$country <- "Bolivia"
 	d0$location <- "San Pedro" 
-	d0$longitude <- -63.4667
-	d0$latitude <- -16.9 
+	d0$longitude <- -63.4772
+	d0$latitude <- -16.8258 
 	d0$elevation <- 230
 	d0$planting_date <- "2013-01-17"
 	d0$harvest_date  <- "2013-05-30"
@@ -79,8 +79,8 @@ carob_script <- function(path) {
 	d1 <- get_data("12CHTSPROA11-1.xls", "1")
 	d1$country <- "Bolivia"
 	d1$location <- "Algarrobal" 
-	d1$longitude <- -63.65
-	d1$latitude <- -21.45 
+	d1$longitude <- -63.4
+	d1$latitude <- -21.334 
 	d1$elevation <- 580
 	d1$planting_date <- "2013-01-05"
 	d1$harvest_date  <- "2013-06-14"
@@ -88,8 +88,8 @@ carob_script <- function(path) {
 	d2 <- get_data("12CHTSPROA12-1.xls", "2")  
     d2$country <- "Bolivia"
 	d2$location <- "Muyupampa" 
-	d2$longitude <- -63.75
-	d2$latitude <- -19.8833 
+	d2$longitude <- -63.7555
+	d2$latitude <- -19.8943 
 	d2$elevation <- 1177
 	d2$planting_date <- "2013-01-15"
 	d2$harvest_date  <- "2013-06-20"
@@ -97,8 +97,8 @@ carob_script <- function(path) {
 	d3 <- get_data("12CHTSPROA16-1.xls", "3")
 	d3$country <- "Ghana"
 	d3$location <- "Kwadaso" 
-	d3$longitude <- -1.65
-	d3$latitude <- 6.7 
+	d3$longitude <- -1.4245
+	d3$latitude <- 7.009 
 	d3$elevation <- 275
 	d3$planting_date <- "2012-10-15"
 	d3$harvest_date  <- "2013-01-30"
@@ -106,8 +106,8 @@ carob_script <- function(path) {
 	d4 <- get_data("12CHTSPROA17-1.xls", "4")
 	d4$country <- "Ghana"
 	d4$location <- "Kwadaso" 
-	d4$longitude <- -1.65
-	d4$latitude <- 6.7 
+	d4$longitude <- -1.4245
+	d4$latitude <- 7.009 
 	d4$elevation <- 275
 	d4$planting_date <- "2012-10-15"
 	d4$harvest_date  <- "2013-01-30"
@@ -115,8 +115,8 @@ carob_script <- function(path) {
 	d5 <- get_data("12CHTSPROA18-1.xls", "5")	  
 	d5$country <- "Ghana"
 	d5$location <- "Kwadaso" 
-	d5$longitude <- -1.65
-	d5$latitude <- 6.7 
+	d5$longitude <- -1.4245
+	d5$latitude <- 7.009 
 	d5$elevation <- 275
 	d5$planting_date <- "2012-10-15"
 	d5$harvest_date  <- "2013-01-30"
@@ -124,8 +124,8 @@ carob_script <- function(path) {
 	d6 <- get_data("12CHTSPROA19-1.xls", "6")  
 	d6$country <- "Myanmar"
 	d6$location <- "Yezin" 
-	d6$longitude <- 96
-	d6$latitude <- 19
+	d6$longitude <- 96.2691
+	d6$latitude <- 19.8315
 	d6$elevation <- NA
 	d6$planting_date <- "2012-10-19"
 	d6$harvest_date  <- "2013-02-10"	
@@ -133,8 +133,8 @@ carob_script <- function(path) {
 	d7 <- get_data("12CHTSPROA22-1.xls", "7")  
 	d7$country <- "Uganda"
 	d7$location <- "Nalweyo, Kibaale District" 
-	d7$longitude <- 30.9833
-	d7$latitude <- 0.9667
+	d7$longitude <- 31.2626
+	d7$latitude <- 1.1210
 	d7$elevation <- 1007
 	d7$planting_date <- "2012-10-09"
 	d7$harvest_date  <- "2013-02-05"
@@ -143,7 +143,9 @@ carob_script <- function(path) {
 	if (!is.null(d$grain_texture)) d$grain_texture <- as.character(d$grain_texture)
 	d$is_survey <- FALSE
 	d$irrigated <- FALSE
-	d$geo_from_source <- TRUE
+	d$geo_from_source <- FALSE
+	d$geo_source <- "Google Maps"
+	d$geo_uncertainty <- NA
 	d$N_fertilizer <- d$P_fertilizer <- d$K_fertilizer <- as.numeric(NA)
 		   
 		   
